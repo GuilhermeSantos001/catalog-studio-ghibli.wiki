@@ -2,15 +2,16 @@
 
 ## Requirements
 
-- [Node.js](https://nodejs.org/en/)
-- [Yarn](https://yarnpkg.com/)
-- [PostgresSQL](https://www.postgresql.org/download/)
+- [Node.js(**v16.17.1**)](https://nodejs.org/en/)
+- [Yarn(**v1.22.19**)](https://yarnpkg.com/)
+- [PostgresSQL(**LTS**)](https://www.postgresql.org/download/)
 
 ### Optional
 
 - [Docker](https://docs.docker.com/engine/install/)
 - [Postman](https://www.postman.com/)
-  - [Ghibli API Collection](https://www.getpostman.com/collections/3b71f28201b9744b6bd7)
+  - `Header Authorization`: 3b93157d4096c56fd6e96570b6016b87f6443202
+  - `Ghibli API Collection`: https://www.getpostman.com/collections/3b71f28201b9744b6bd7
 
 ## Environment variables
 Please create the `.env` file in root folder of project
